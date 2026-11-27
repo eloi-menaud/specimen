@@ -96,6 +96,7 @@ optgroup {
   font-size: inherit;
 }
 
+input[type="file"]::file-selector-button,
 button{
     background-color: var(--back);
     border: 1px solid var(--front);
@@ -106,6 +107,8 @@ button{
         color: var(--back);
     }
 }
+
+
 
 input[type="text"],
 input[type="password"]{
