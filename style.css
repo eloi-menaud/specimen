@@ -108,6 +108,9 @@ button{
     }
 }
 
+input[type="file"]::file-selector-button{
+    font-family: "IBM Plex Mono", monospace;
+}
 
 
 input[type="text"],
